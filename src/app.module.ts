@@ -11,6 +11,7 @@ import { ScheduleModule } from '@nestjs/schedule';
 import { NotificationsModule } from './notifications/notifications.module';
 import { EmailModule } from './email/email.module';
 import { SupportModule } from './support/support.module';
+import { MarketDataModule } from './market-data/market-data.module';
 
 
 @Module({
@@ -36,6 +37,7 @@ import { SupportModule } from './support/support.module';
       ? { rejectUnauthorized: false }
       : false,
 }),
+    MarketDataModule,
   ],
   controllers: [],
   providers: [],
